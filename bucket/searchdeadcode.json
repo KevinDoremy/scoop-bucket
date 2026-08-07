@@ -1,12 +1,12 @@
 {
-    "version": "0.19.1",
+    "version": "0.20.0",
     "description": "Detect and safely remove dead code in Android projects (Kotlin & Java)",
     "homepage": "https://github.com/KevinDoremy/SearchDeadCode",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/KevinDoremy/SearchDeadCode/releases/download/v0.19.1/searchdeadcode-windows-x86_64.exe#/searchdeadcode.exe",
-            "hash": "d75e90c7146a316ac62f89fd0eb34ccc894d03e1fdcdec17fa07ee879ff2d505"
+            "url": "https://github.com/KevinDoremy/SearchDeadCode/releases/download/v0.20.0/searchdeadcode-windows-x86_64.exe#/searchdeadcode.exe",
+            "hash": "9bf3d30b47160b21de5da8f0933ebd2086c8282854e153e3ff229ed9c2b5f811"
         }
     },
     "bin": "searchdeadcode.exe",
